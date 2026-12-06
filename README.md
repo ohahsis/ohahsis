@@ -1,6 +1,6 @@
 #### 프로젝트
 - <b>5XBread</b> — 인기 빵 오픈 순간 요청이 몰려도 재고보다 많이 예약되지 않는 픽업 예약 서비스 (개인, 2026.08) · [GitHub](https://github.com/ohahsis/5xbread)
-- <b>일상감독</b> - 기/승/전/결 의 구조로 전문적인 글쓰기와 메모 어플리케이션의 간극을 줄이기 위한 어플리케이션 (개인, 2026.04) [GitHub](https://github.com/ohahsis/Daily-Director)
+- <b>일상감독</b> - 기/승/전/결 의 구조로 전문적인 글쓰기와 메모 어플리케이션의 간극을 줄이기 위한 어플리케이션 (개인, 2025.06) [GitHub](https://github.com/ohahsis/Daily-Director)
 - <b>Sci.Q</b> — AI 과학 질의응답 커뮤니티 (2인 팀, 2024.09) · [GitHub](https://github.com/ohahsis/Supernova)
 - <b>모각코테</b> - Alan AI 기술을 활용한 코딩테스트 도우미 (5인 팀, 2024.08) · [GitHub](https://github.com/ohahsis/mogak-codingtest)
 
